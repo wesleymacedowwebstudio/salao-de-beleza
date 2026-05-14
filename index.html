@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salão Bella Vida</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<header>
+    <h1>Salão Bella Vida 🤍</h1>
+    <p>Realçando sua beleza todos os dias ✨</p>
+</header>
+
+<nav>
+    <a href="#home">Início</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#agendamento">Agendamento</a>
+    <a href="#contato">Contato</a>
+</nav>
+
+<section class="banner" id="home">
+    <h2>Seu momento de beleza começa aqui 💖</h2>
+</section>
+
+<section id="servicos" class="servicos">
+    <h2>Nossos Serviços</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>💇 Corte</h3>
+            <p>Estilo moderno e personalizado.</p>
+        </div>
+
+        <div class="card">
+            <h3>💁 Escova</h3>
+            <p>Cabelos alinhados e brilhantes.</p>
+        </div>
+
+        <div class="card">
+            <h3>💅 Manicure</h3>
+            <p>Unhas lindas e bem cuidadas.</p>
+        </div>
+    </div>
+</section>
+
+<section id="agendamento" class="agendamento">
+    <h2>Agende seu horário</h2>
+
+    <div class="info-agendamento">
+      Coloque seu nome, telefone, escolha o serviço, a data e o horário para finalizar seu agendamento 🤍
+    </div>
+
+    <form id="formAgendamento">
+      <input type="text" id="nome" placeholder="Seu nome" required>
+      <input type="tel" id="telefone" placeholder="Telefone" required>
+
+      <select id="servico" required>
+            <option value="">Escolha o serviço</option>
+            <option>Corte</option>
+            <option>Escova</option>
+            <option>Manicure</option>
+        </select>
+
+        <input type="date" id="data" lang="pt-br" required>
+        <input type="time" id="hora" lang="pt-br" required>
+
+        <button type="submit">Agendar via WhatsApp</button>
+    </form>
+</section>
+
+<section id="contato" class="contato">
+    <h2>Contato</h2>
+    <p>📍 Rua Exemplo, 123</p>
+    <p>📞 (21) 99999-9999</p>
+</section>
+
+<footer>
+    <p>© 2026 Salão Bella Vida</p>
+</footer>
+
+<!-- BOTÃO WHATSAPP -->
+<a href="https://wa.me/5521999999999" class="whatsapp" target="_blank">
+    💬
+</a>
+
+<script>
+document.getElementById("formAgendamento").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    let nome = document.getElementById("nome").value;
+    let telefone = document.getElementById("telefone").value;
+    let servico = document.getElementById("servico").value;
+    let data = document.getElementById("data").value;
+    let hora = document.getElementById("hora").value;
+
+    let mensagem = `Olá! Quero agendar um horário:%0A
+Nome: ${nome}%0A
+Telefone: ${telefone}%0A
+Serviço: ${servico}%0A
+Data: ${data}%0A
+Hora: ${hora}`;
+
+    let numero = "5521999999999"; // 🔥 COLOQUE SEU NÚMERO AQUI
+
+    let url = `https://wa.me/${numero}?text=${mensagem}`;
+
+    window.open(url, "_blank");
+});
+</script>
+
+</body>
+</html>

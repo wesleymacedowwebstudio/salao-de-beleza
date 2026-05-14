@@ -1,0 +1,209 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(120deg, #fff0f5, #ffe4e1);
+    color: #333;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(45deg, #ff4d88, #ff99aa);
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* MENU */
+nav {
+    display: flex;
+    justify-content: center;
+    background: #222;
+}
+
+nav a {
+    color: white;
+    padding: 15px 20px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #ff4d88;
+}
+
+/* BANNER */
+.banner {
+    height: 300px;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.banner h2 {
+    font-size: 2rem;
+}
+
+h1{
+    padding: 10px;
+}
+
+/* SERVIÇOS */
+.servicos {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    width: 220px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* AGENDAMENTO */
+.agendamento {
+    padding: 50px 20px;
+    text-align: center;
+    background: linear-gradient(120deg, #ffe4ec, #ffd6e0);
+}
+
+.agendamento h2{
+  margin-bottom: 15px;
+}
+
+.info-agendamento{
+  max-width:300px;
+  margin:0 auto 15px;
+  background:#ff4d88;
+  border:1px solid #333;
+  padding:15px;
+  border-radius:10px;
+  color:#fff;
+  font-size:14px;
+  text-align:center;
+  opacity:0.95;
+}
+
+input,
+select,
+textarea{
+  background:#fff !important;
+  color:#000 !important;
+  -webkit-appearance:none;
+  appearance:none;
+}
+
+input::placeholder{
+  color:#555;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 320px;
+    margin: 30px auto;
+    gap: 12px;
+}
+
+input, select {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+
+input,
+select,
+button{
+  width:100%;
+}
+
+input[type="date"]{
+  background:#fff !important;
+  color:#000 !important;
+  font-size:16px;
+  min-height:48px;
+}
+
+button {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #ff4d88;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #e6005c;
+}
+
+/* CONTATO */
+.contato {
+    padding: 40px;
+    text-align: center;
+}
+
+/* FOOTER */
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* BOTÃO WHATSAPP */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    font-size: 28px;
+    padding: 15px 18px;
+    border-radius: 50%;
+    text-decoration: none;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition: 0.3s;
+    z-index: 1000;
+}
+
+.whatsapp:hover {
+    background: #1ebe5d;
+    transform: scale(1.1);
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+    .banner h2 {
+        font-size: 1.5rem;
+    }
+}
